@@ -326,17 +326,6 @@ def main():
     else:
         st.info("👆 Please provide text using one of the input methods above.")
     
-    # Footer
-    st.markdown("---")
-    st.markdown(
-        """
-        <div style='text-align: center; color: #666; padding: 20px;'>
-            <p>Built with ❤️ using Streamlit and Hugging Face Transformers</p>
-            <p>Extractive Summarization • Machine Learning • NLP</p>
-        </div>
-        """,
-        unsafe_allow_html=True
-    )
 
 
 if __name__ == "__main__":
