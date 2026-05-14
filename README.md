@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📝 AI Text Summarizer
 
 A powerful web-based text summarization application using Machine Learning and Natural Language Processing. This tool uses extractive summarization to identify and extract the most important sentences from your documents.
